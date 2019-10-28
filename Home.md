@@ -6,7 +6,7 @@
 
 [Link ArtStation](https://www.artstation.com/aitorbq1999)
 
-| Nombre  | Aitor |
+| Nombre  | Apellidos |
 | ------------- | ------------- |
-| Apellido  | Baños Querol  |
+| Aitor | Baños Querol  |
 
