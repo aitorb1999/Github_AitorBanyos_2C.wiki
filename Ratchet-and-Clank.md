@@ -8,5 +8,6 @@
 | Distribuidor | Sony Computer Entertainment |
 | Plataforma(s)  | Play Station  |
 | Genero  | Platformas y Disparos en tercera persona |
+| Web Oficial  | www.ratchetandclank.com  |	
 
 
