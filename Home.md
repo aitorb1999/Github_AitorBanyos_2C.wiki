@@ -4,6 +4,6 @@
 
 ![Logotipo](https://cdnb.artstation.com/p/marketplace/presentation_assets/000/054/647/large/file.jpg?1544110861)
 
-[Link ARtStation](https://www.artstation.com/aitorbq1999)
+[Link ArtStation](https://www.artstation.com/aitorbq1999)
 
 
