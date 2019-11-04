@@ -1,6 +1,4 @@
-**WIKI**
-
-[![Logotipo](https://psmedia.playstation.com/is/image/psmedia/ratchet-and-clank-listing-thumb-01-ps4-eu-02jun15?$Icon$)](https://ratchetandclank.fandom.com/es/wiki/Ratchet_%26_Clank_Wiki)
+[![Logotipo](http://www.pngall.com/wp-content/uploads/2016/07/Ratchet-Clank-PNG.png)](https://ratchetandclank.fandom.com/es/wiki/Ratchet_%26_Clank_Wiki)
 
 
 | Desarrollador | Insomniac Games |
