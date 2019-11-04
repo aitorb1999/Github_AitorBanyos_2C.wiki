@@ -1,4 +1,4 @@
-[![Logotipo](http://www.pngall.com/wp-content/uploads/2016/07/Ratchet-Clank-PNG.png)](https://ratchetandclank.fandom.com/es/wiki/Ratchet)
+[![Logotipo](http://www.pngall.com/wp-content/uploads/2016/07/Ratchet-Clank-PNG.png)](https://ratchetandclank.fandom.com/wiki/Ratchet)
 
 
 | Raza | Lombax |
