@@ -41,3 +41,4 @@ Por otro lado, existe también una película de animación digital basada en la 
 | Ratchet & Clank: Nexus | 2013  |		
 
 
+[Siguiente Pagina](Ratchet)
