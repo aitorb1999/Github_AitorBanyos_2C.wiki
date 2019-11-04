@@ -1,3 +1,12 @@
+[![Logotipo](https://vignette.wikia.nocookie.net/jak-y-daxter/images/8/86/Clank.png/revision/latest?cb=20130426181105&path-prefix=es)](https://ratchetandclank.fandom.com/es/wiki/Clank)
+
+
+| Raza | Robot |
+| ------------- | ------------- |
+| Procedencia | Gran Reloj |
+| Voz  | David Kaye |
+| Altura  | 0,67 m |
+
 **HISTORIA**
 
 Clank, cuyo verdadero nombre es XJ061, era un robot y el mejor amigo de Ratchet, ademas de ser el co-protagonista de Ratchet & Clank. Clank nació en el planeta Quartu, pero su alma fue creada en el Gran Reloj por el Zoni más (brillante/inteligente) de todos; Orvus. Su voz es interpretada por David Kaye en todas sus apariciones.
