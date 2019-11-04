@@ -22,5 +22,5 @@ La serie también ha destacado por presentar una galería de personajes de lo m�
 
 Como se ha mencionado antes, la serie también ofrece partes de conducción. Ratchet puede correr a bordo de turbo-tablas de skate, pilotar naves de combate y destruir enemigos en el espacio o sobre el terreno, conducir vehículos por el desierto, entre otros muchos más. La jugabilidad de estas fases es muy sencilla y asequible, muy bien pensada para jugadores de todas las edades.
 
-Hay que decir también que, a pesar del elevado número de armas y destrucción que existe en esta serie, sumado al hecho de que hay algunos personajes (buenos o villanos) que mueren, el juego está catalogado para todos los públicos, debido a que no hay violencia explícita y la mayoría de enemigos son robots o monstruos.
+Hay que decir también que, a pesar del elevado número de armas y destrucción que existe en esta serie, sumado al hecho de que hay algunos personajes (buenos o villanos) que mueren, el juego está catalogado para todos los públicos, debido a que no hay violencia explícita y la mayoría de enemigos son robots o monstruos. 
 
