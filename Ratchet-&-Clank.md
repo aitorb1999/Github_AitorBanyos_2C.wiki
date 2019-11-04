@@ -12,15 +12,32 @@
 
 **CARACTERÍSTICAS**
 
-La serie destaca por ofrecer aventuras de acción con gráficos 3D, que combinan varios géneros como las plataformas, shooter en primera y tercera persona, conducción, puzles y pilotaje. A pesar de la mezcla de géneros tan dispares, todos están muy bien dosificados y ayudan a que las aventuras no caigan en la monotonía, pues continuamente el jugador se enfrenta a nuevos retos totalmente diferentes a los anteriores. Aunque también hay que aclarar que, a excepción del primer videojuego de la serie (Ratchet & Clank, de PlayStation 2 aparecido en 2000), las siguientes entregas han visto más reducidas las zonas plataformeras, en favor a la acción con disparos.
+Ratchet & Clank (ラチェット＆クランク Rachetto & Kuranku en Japón) es una saga de videojuegos de plataformas y disparos en tercera persona para PlayStation 2, PSP, PlayStation 3, PlayStation Vita y PlayStation 4, aunque también existen versiones para teléfonos móviles. Fue creada por la compañía Insomniac Games en el año 2000, siendo Ratchet & Clank de PlayStation 2 el primer título de la franquicia.
 
-El desarrollo es prácticamente igual en todos los juegos. El jugador controla a Ratchet por unos mundos construidos en 3D, explorándolos, derrotando enemigos, consiguiendo nuevo armamento, objetos ocultos y desarrollando la trama. A medida que la historia avanza, se abre la posibilidad de partir hacia nuevos planetas (mediante un mapa), en donde vivir más aventuras, con nuevos y más secretos por descubrir. Principalmente el jugador controla a Ratchet, pero en algunas ocasiones puede controlar a Clank (su amigo robot que siempre lleva en la espalda) en algunas misiones.
+Los protagonistas son Ratchet, un mecánico lombax, amante de la acción y las aventuras, y Clank, un pequeño pero inteligente robot que Ratchet lleva acoplado a la espalda en sus aventuras. El jugador controla principalmente a Ratchet, mientras que Clank es utilizado directamente con menos frecuencia. La temática general del juego es la de ambos viajando por varios planetas ayudando en lo posible y reuniendo armas y artilugios con los que seguir avanzando y resolver el conflicto principal de cada videojuego.
 
-Uno de los mayores atractivos es el amplio arsenal de armas que Ratchet puede ir encontrando o comprando en los distintos establecimientos. A las variaciones de las clásicas armas de fuego como pistolas duales, lanzacohetes, lanzagranadas o fusiles de plasma, se suman armas muy cómicas y absurdas como el "Ovejeitor", que convierte a los enemigos en dóciles ovejas; el "Burlófono", con el que pueden atraer a los enemigos con sonidos graciosos a modo de burla; o el "Guante perdición", que convoca a pequeños robotitos para que persigan y aniquilen a los enemigos. Cada entrega de la serie ofrece nuevas armas, tanto en variedad como en número, por lo que en las últimas entregas Ratchet puede conseguir prácticamente una veintena de armas diferentes. Hay que mencionar un arma en concreto conocida como T.A.U.N. (RYNO en su versión original). T.A.U.N. son las siglas de la frase "Te abro una nueva", y es el arma más poderosa de la galaxia. Sin embargo, en todos los juegos, aunque el arma ha llevado el mismo nombre, tanto su aspecto como su efectividad han variado, por tanto, aunque comparta el nombre, el arma es totalmente diferente en cada juego. En cada juego, el T.A.U.N. lleva un número asignado correspondiente a la entrega a la que el jugador está jugando (T.A.U.N. en el primer juego, T.A.U.N. II en la segunda entrega, etc). A partir de la segunda entrega, las armas pueden adquirir puntos de experiencia derrotando a los enemigos. Al subir de nivel, su potencia aumenta y es posible adquirir nuevas características.
+Actualmente han sido lanzados diez títulos, seis para PlayStation 2, dos de los cuales también para PSP, otros seis para PlayStation 3 y uno para PlayStation 4. Existe también un recopilatorio para PlayStation 3 y PlayStation Vita titulado The Ratchet & Clank Trilogy HD, que engloba la trilogía original aparecida en PlayStation 2 optimizados en alta definición y con soporte en línea. Del mismo modo, también se encuentra disponible el título Ratchet: Gladiator HD exclusivamente para PlayStation Network de PlayStation 3, una adaptación en alta definición del clásico título de PlayStation 2.
 
-La serie también ha destacado por presentar una galería de personajes de lo más curioso e interesante. Aparte de los dos protagonistas (Ratchet y Clank), tenemos al Capitán Qwark, un estrafalario "superhéroe" que ha aparecido, de un modo u otro, en todos los juegos de la serie, ya sea como héroe, villano o simple cameo. Es un personaje que se define a sí mismo como un superhéroe de la galaxia, aunque sus métodos no son todo lo limpios y justos como debería, ya que incluso en dos ocasiones trató de matar a Ratchet y a Clank. De todos modos, y aunque no tenga mucha lógica, se hicieron amigos. Los villanos en los juegos de la serie han ido variando, pero se puede destacar uno en particular, el Doctor Nefarius, que además ha aparecido en cuatro de los juegos de la serie. Nefarius fue convertido en un robot por culpa del Capitán Qwark, y desde entonces, odia todo ser viviente de materia orgánica (los define como "blandengues"). Sin embargo, si se analiza la psicología de Nefarius, se puede comprobar que, más que villano, es un "personaje bueno que quiere ser malo" sin conseguirlo, ya que sus planes nunca le salen bien. Este villano se hizo tan popular que, incluso, aparece como uno de los protagonistas y personaje jugable en Ratchet & Clank: Todos para uno.
+En el certamen E3 2014 de Los Ángeles se anunció una reinterpretación del primer título, Ratchet & Clank (original de PS2) para la consola PlayStation 4.
 
-Como se ha mencionado antes, la serie también ofrece partes de conducción. Ratchet puede correr a bordo de turbo-tablas de skate, pilotar naves de combate y destruir enemigos en el espacio o sobre el terreno, conducir vehículos por el desierto, entre otros muchos más. La jugabilidad de estas fases es muy sencilla y asequible, muy bien pensada para jugadores de todas las edades.
+Por otro lado, existe también una película de animación digital basada en la franquicia, titulada simplemente Ratchet & Clank, que cuenta la historia del juego original algo modificada y cuyo estreno fue el 23 de abril de 2016 en América.
 
-Hay que decir también que, a pesar del elevado número de armas y destrucción que existe en esta serie, sumado al hecho de que hay algunos personajes (buenos o villanos) que mueren, el juego está catalogado para todos los públicos, debido a que no hay violencia explícita y la mayoría de enemigos son robots o monstruos. 
+**LANZAMIENTOS**
+
+| JUEGO | AÑO DE LANZAMIENTO |
+| ------------- | ------------- |
+| Ratchet & Clank | 2002 |
+| Ratchet & Clank: Totalmente a tope  | 2003 |
+| Ratchet & Clank: Pon tu Arsenal a Tope | 2004 |
+| Ratchet: Gladiator | 2005  |	
+| Ratchet & Clank: El Tamaño Importa | 2007 |
+| Ratchet y Clank: Armados hasta los dientes | 2007 |
+| Secret Agent Clank | 2008 |
+| Ratchet & Clank Future: En busca del Tesoro | 2008  |
+| Ratchet and Clank: Atrapados en el tiempo | 2009 |
+| Ratchet and Clank: Todos para uno | 2011 |
+| The Ratchet & Clank Trilogy | 2012 |
+| Ratchet & Clank: QForce | 2012  |
+| Ratchet & Clank: Nexus | 2013  |		
+
 
