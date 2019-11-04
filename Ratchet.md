@@ -1,1 +1,0 @@
-![Logotipo](https://psmedia.playstation.com/is/image/psmedia/ratchet-and-clank-two-column-characters-ratchet-01-ps4-eu-24mar16?$TwoColumn_Image$)
