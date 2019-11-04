@@ -35,4 +35,5 @@ En Ratchet & Clank: QForce, Ratchet y Clank ayudan a Qwark a defenderse de un en
 En Ratchet & Clank: Nexus, ahora con 26 años de edad y una mente mas madura, Ratchet tiene que volver a vivir otro trágico momento al presenciar en primera persona las muertes de dos de sus amigos mas cercanos, Cronk y Zephyr por culpa de Vendra Prog, una bruja infra a la cual Ratchet había derrotado y capturado previamente. Sin embargo, Ratchet se compadece de su hermano, Neftin Prog, aunque no le importo enfrentarse a el y derrotarlo. Lamentablemente Vendra trajo a la dimensión con la ayuda de un nuevo dimensionador a todos los infras junto a su líder, el Señor Ojo, quien la traiciona, forzando a Ratchet y a Clank a aliarse con Neftin para recuperar a su hermana y regresar a los infras a su dimensión. Finalmente los hermanos Prog van a la cárcel como parte del trato y Ratchet consigue derrotar al Señor Ojo, devolviéndolo a su dimensión. Al final, Ratchet admira por ultima vez su vida y a las personas que quiere y se marcha camino a una nueva misión.
 
 [Anterior Pagina](Ratchet & Clank)
+
 [Siguiente Pagina](Clank)
