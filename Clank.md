@@ -32,3 +32,5 @@ Pasados dos años desde la derrota de Nefarius, en Ratchet & Clank: Todos Para U
 En Ratchet & Clank: QForce, Clank y Ratchet ayudan a Qwark a defenderse de un enemigo misterioso que finalmente revela ser Stuart Zurgo, un antiguo fanático del capitán y a quien derrotan con poca dificultad.
 
 Durante Ratchet & Clank: Nexus, ahora con 11 años de edad, Clank no puede evitar que dos de sus amigos mas cercanos, Cronk y Zephyr, mueran por culpa de Vendra Prog, una bruja infra a la cual habían derrotado y capturado previamente. Clank y Ratchet van en busca de los hermanos Prog y en el camino obtiene la habilidad de infiltrare en el Infraverso por túneles interdimensionales. En un momento dado, Clank se ve forzado a aliarse con Neftin Prog de que Vendra haya sido traicionada por los infras junto a su líder, el Señor Ojo, luego de que fueran traídos con la ayuda del dimensionador. Finalmente, Clank rescata a Vendra y Ratchet consigue derrotar al Señor Ojo, devolviéndolo a su dimensión. Al final, Clank comparte un divertido momento con su fiel amigo antes de ir con Talwyn y llevarse lo que quedo del dimensionador.
+
+[Anterior Pagina](Ratchet)
