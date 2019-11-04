@@ -1,4 +1,4 @@
-[![Logotipo](https://vignette.wikia.nocookie.net/jak-y-daxter/images/8/86/Clank.png/revision/latest?cb=20130426181105&path-prefix=es)](https://ratchetandclank.fandom.com/es/wiki/Clank)
+[![Logotipo](https://vignette.wikia.nocookie.net/jak-y-daxter/images/8/86/Clank.png/revision/latest?cb=20130426181105&path-prefix=es)](https://ratchetandclank.fandom.com/wiki/Clank)
 
 
 | Raza | Robot |
